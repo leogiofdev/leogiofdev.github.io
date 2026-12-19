@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siderbit: Black Hole Arcade</title>
+<meta name="description" content="Let the greens in. Block everything else. A one-thumb arcade game, out now on Google Play.">
+<meta property="og:title" content="Siderbit: Black Hole Arcade">
+<meta property="og:description" content="Let the greens in. Block everything else. Out now on Google Play.">
+<meta property="og:image" content="https://leogiofdev.github.io/siderbit/cover.png">
+<meta property="og:url" content="https://leogiofdev.github.io/siderbit/">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="icon.png">
+<style>
+* { box-sizing: border-box; }
+body {
+	margin: 0;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background: #05060f;
+	color: #e8e8f0;
+	font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	text-align: center;
+}
+main { flex: 1; width: 100%; max-width: 460px; margin: 0 auto; padding: 40px 20px 24px; }
+.icon { width: 128px; height: 128px; border-radius: 28px; }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 20px 0 8px; }
+p { margin: 8px 0; }
+.sub { color: #a0a0b8; }
+.badge { display: inline-block; margin: 20px 0 8px; }
+.badge img { display: block; width: 240px; max-width: 100%; height: auto; }
+.help { margin-top: 20px; padding: 14px 16px; border: 1px solid #2a2a3c; border-radius: 12px; font-size: 0.95rem; }
+button {
+	margin-top: 8px;
+	min-height: 44px;
+	padding: 8px 20px;
+	border: 1px solid #4fd2f0;
+	border-radius: 22px;
+	background: none;
+	color: #4fd2f0;
+	font: inherit;
+	cursor: pointer;
+}
+a { color: #4fd2f0; }
+#url { overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+footer { padding: 16px 20px 24px; color: #a0a0b8; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="icon.png" alt="Siderbit icon" width="128" height="128">
+<h1>Siderbit: Black Hole Arcade</h1>
+<p>Let the greens in. Block everything else.</p>
+<p class="sub">A one-thumb arcade game. How long can you last?</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.leogiofdev.siderbit"><img src="google-play-badge.png" alt="Get it on Google Play"></a>
+<div class="help">
+<p>Button not opening? Search <strong>Siderbit</strong> on Google Play, or copy the link and paste it in your browser.</p>
+<button type="button" id="copy">Copy link</button>
+<p id="url" hidden>https://play.google.com/store/apps/details?id=com.leogiofdev.siderbit</p>
+</div>
+</main>
+<footer>
+<a href="privacy.html">Privacy Policy</a> · <a href="../">leogiofdev</a>
+<p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+<script>
+// Dentro Instagram il link allo store a volte non si apre: resta la copia dell'indirizzo.
+const url = "https://play.google.com/store/apps/details?id=com.leogiofdev.siderbit";
+const button = document.getElementById("copy");
+button.addEventListener("click", async () => {
+	let done = false;
+	try {
+		await navigator.clipboard.writeText(url);
+		done = true;
+	} catch (e) {
+		const field = document.createElement("textarea");
+		field.value = url;
+		document.body.append(field);
+		field.select();
+		done = document.execCommand("copy");
+		field.remove();
+	}
+	if (done) button.textContent = "Link copied";
+	else document.getElementById("url").hidden = false;
+});
+</script>
+</body>
+</html>
