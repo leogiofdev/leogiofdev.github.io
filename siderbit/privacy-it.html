@@ -10,7 +10,7 @@
 <main>
 <p class="lang"><a href="privacy.html">English</a></p>
 <h1>Siderbit – Informativa sulla privacy</h1>
-<p class="meta">Ultimo aggiornamento: 26 dicembre 2026 · Sviluppatore: leogiofdev</p>
+<p class="meta">Ultimo aggiornamento: 28 dicembre 2026 · Sviluppatore: leogiofdev</p>
 
 <p>Questa informativa spiega quali dati tratta il gioco <strong>Siderbit</strong> (app Android
 <code>com.leogiofdev.siderbit</code>), perché, per quanto tempo e come puoi farli cancellare.</p>
@@ -27,6 +27,8 @@ trattamento. Per domande o richieste sulla privacy:
 <li>Solo le <strong>funzioni online</strong> usano il nostro server: la classifica della Daily, gli amici e le sfide.
 Salva l'ID giocatore di Google Play Games, il nome in classifica che scegli, i tuoi punteggi della Daily, i tuoi amici e
 le tue sfide.</li>
+<li>Le <strong>notifiche</strong> su amicizie e sfide sono facoltative e spente finché non le attivi. Vengono inviate tramite
+Firebase Cloud Messaging di Google.</li>
 <li>Puoi cancellare i tuoi dati online quando vuoi: vedi <a href="delete-data-it.html">Cancella i tuoi dati</a>.</li>
 </ul>
 
@@ -56,6 +58,12 @@ sfida possono vedere anche quello precedente. Se blocchi qualcuno, non glielo di
 <li><strong>Sfide</strong> – con chi giochi, date, esito e, per la tua partita, punteggio, fase, statistiche, tipo di
 controllo e orari. Il tuo avversario vede il tuo nome, se hai giocato, il tuo punteggio (dopo aver giocato o a sfida
 finita) e l'esito. Le sfide non compaiono in nessuna classifica pubblica.</li>
+<li><strong>Notifiche (solo se le attivi)</strong> – un codice (token) che il servizio Firebase Cloud Messaging di Google
+assegna al gioco sul tuo telefono, e la lingua del gioco. Ci servono per inviarti le notifiche su richieste di amicizia, sfide
+ricevute o accettate, risultati e scadenze. Ogni notifica passa da Google e può contenere il nome in classifica dell'altro
+giocatore e i punteggi della sfida. Per consegnarla, Google usa anche un identificativo dell'installazione del gioco
+(Firebase installation ID) e dati tecnici come la versione dell'app. Non usiamo Google Analytics e non misuriamo se apri le
+notifiche. Finché non le attivi, il gioco non contatta Firebase.</li>
 <li><strong>Registro della partita</strong> – un riepilogo compatto di cosa è successo durante una partita Daily o una sfida (per
 esempio quando è comparsa ogni pallina e come è finita), usato solo per verificare che il punteggio sia autentico e
 impedire i trucchi.</li>
@@ -68,6 +76,8 @@ tecnici di breve durata. Non li usiamo per localizzarti né per profilarti.</li>
 <ul>
 <li>Per fornirti le funzioni online che scegli di usare: classifica della Daily, amici e sfide (esecuzione del servizio
 che richiedi).</li>
+<li>Per inviarti le notifiche: solo con il tuo consenso, che puoi revocare in qualsiasi momento nel gioco (Sfide 1v1 →
+Opzioni) o nelle impostazioni del telefono.</li>
 <li>Per mantenere la gara corretta: controlli anti-trucchi su punteggi e registri, filtro sui nomi offensivi,
 esclusione di chi bara (legittimo interesse nostro e degli altri giocatori a una gara leale).</li>
 </ul>
@@ -79,7 +89,9 @@ che non supera i controlli anti-trucchi può essere escluso dalla classifica; se
 <li><strong>Supabase</strong> (database e funzioni del server) – dati conservati nell'UE (Francoforte, Germania).</li>
 <li><strong>GitHub</strong> (Microsoft) – conserva le copie di sicurezza giornaliere del database, ad accesso privato.</li>
 <li><strong>Google</strong> – fornisce l'accesso con Play Games, secondo le
-<a href="https://policies.google.com/privacy?hl=it">Norme sulla privacy di Google</a>.</li>
+<a href="https://policies.google.com/privacy?hl=it">Norme sulla privacy di Google</a>. Se attivi le notifiche, le consegna con
+<strong>Firebase Cloud Messaging</strong> (vedi <a href="https://firebase.google.com/support/privacy?hl=it">Privacy e sicurezza
+in Firebase</a>). Google Play dice inoltre al gioco se c'è un aggiornamento: da questo controllo noi non riceviamo dati.</li>
 </ul>
 <p>Questi fornitori agiscono secondo le nostre istruzioni. Alcuni hanno sede negli Stati Uniti o possono accedere ai
 dati da lì; questi trasferimenti sono coperti dal Data Privacy Framework UE-USA e/o dalle Clausole contrattuali tipo
@@ -92,6 +104,10 @@ della Commissione europea. Non comunichiamo i tuoi dati a nessun altro, salvo ob
 vengono ritirate.</li>
 <li>Sfide: finché tu o il tuo avversario non chiedete di cancellare i vostri dati; restano anche se vi togliete dagli
 amici.</li>
+<li>Notifiche: quando le disattivi nel gioco, cancelliamo il token dal nostro server e chiediamo a Google di cancellare
+l'identificativo dell'installazione, che Google elimina dai suoi sistemi entro 180 giorni. Se disinstalli il gioco, o blocchi le
+notifiche solo dalle impostazioni del telefono, cancelliamo il token quando Google ci segnala che non è più valido, o al più tardi
+dopo 270 giorni senza utilizzo. L'elenco delle notifiche da inviare viene cancellato dopo 7 giorni.</li>
 <li>Registri delle partite: cancellati automaticamente dopo 30 giorni.</li>
 <li>Copie di sicurezza del database: conservate 30 giorni, poi cancellate; i dati cancellati spariscono dalle copie
 entro questo periodo.</li>

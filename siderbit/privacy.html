@@ -10,7 +10,7 @@
 <main>
 <p class="lang"><a href="privacy-it.html">Italiano</a></p>
 <h1>Siderbit – Privacy Policy</h1>
-<p class="meta">Last updated: 26 December 2026 · Developer: leogiofdev</p>
+<p class="meta">Last updated: 28 December 2026 · Developer: leogiofdev</p>
 
 <p>This policy explains what data the game <strong>Siderbit</strong> (Android app <code>com.leogiofdev.siderbit</code>)
 handles, why, for how long, and how you can have it deleted.</p>
@@ -27,6 +27,8 @@ controller. Contact for any privacy question or request:
 <li>Only the <strong>online features</strong> use our server: the Daily leaderboard, friends and challenges. It stores
 your Google Play Games player ID, the leaderboard name you choose, your Daily scores, your friends and your
 challenges.</li>
+<li><strong>Notifications</strong> about friends and challenges are optional and off until you turn them on. They are sent
+through Google's Firebase Cloud Messaging.</li>
 <li>You can delete your online data at any time: see <a href="delete-data.html">Delete your data</a>.</li>
 </ul>
 
@@ -55,6 +57,12 @@ previous one for 30 days. If you block someone, we don't tell them.</li>
 <li><strong>Challenges</strong> – who you play against, dates, result and, for your own game, score, phase, statistics,
 type of control and times. Your opponent sees your name, whether you have played, your score (after playing, or once the
 challenge is over) and the result. Challenges never appear on any public leaderboard.</li>
+<li><strong>Notifications (only if you turn them on)</strong> – a code (token) that Google's Firebase Cloud Messaging service
+assigns to the game on your phone, and the game language. We need them to send notifications about friend requests, challenges
+received or accepted, results and deadlines. Each notification passes through Google and may contain the other player's
+leaderboard name and the challenge scores. To deliver it, Google also uses an identifier of the game's installation
+(Firebase installation ID) and technical data such as the app version. We don't use Google Analytics or measure whether you
+open notifications. Until you turn them on, the game does not contact Firebase.</li>
 <li><strong>Game event log</strong> – a compact record of what happened during a Daily game or a challenge (for example when each ball
 appeared and how it ended), used only to check that the score is genuine and to prevent cheating.</li>
 <li><strong>Technical data</strong> – like any online service, our hosting provider processes your IP address and
@@ -66,6 +74,8 @@ We do not use it to locate you or build a profile.</li>
 <ul>
 <li>To provide the online features you choose to use: Daily leaderboard, friends and challenges (performance of the
 service you request).</li>
+<li>To send you notifications: only with your consent, which you can withdraw at any time in the game (1v1 challenges →
+Options) or in your phone's settings.</li>
 <li>To keep the competition fair: anti-cheat checks on scores and event logs, a filter on offensive names, and
 banning cheaters (our legitimate interest, and that of the other players, in a fair game).</li>
 </ul>
@@ -77,7 +87,9 @@ the anti-cheat checks may be excluded from the leaderboard; if you think this is
 <li><strong>Supabase</strong> (database and server functions) – data stored in the EU (Frankfurt, Germany).</li>
 <li><strong>GitHub</strong> (Microsoft) – stores daily backups of the database, with private access only.</li>
 <li><strong>Google</strong> – provides the Play Games sign-in, under
-<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. If you turn on notifications, it also delivers them with
+<strong>Firebase Cloud Messaging</strong> (see <a href="https://firebase.google.com/support/privacy">Privacy and Security in
+Firebase</a>). Google Play also tells the game whether an update is available: we don't receive any data from this check.</li>
 </ul>
 <p>These providers act on our instructions. Some of them are based in, or may access data from, the United States;
 such transfers are covered by the EU-US Data Privacy Framework and/or the European Commission's Standard Contractual
@@ -89,6 +101,10 @@ Clauses. We do not share your data with anyone else, except if required by law.<
 <li>Friends and blocked players: until you remove or unblock them. Friend requests: until they are answered or
 withdrawn.</li>
 <li>Challenges: until you or your opponent ask us to delete your data; they are kept even if you stop being friends.</li>
+<li>Notifications: when you turn them off in the game, we delete the token from our server and ask Google to delete the
+installation identifier, which Google removes from its systems within 180 days. If you uninstall the game, or block notifications
+only in your phone's settings, we delete the token when Google tells us it is no longer valid, or after 270 days without use at
+the latest. The list of notifications to send is deleted after 7 days.</li>
 <li>Game event logs: deleted automatically after 30 days.</li>
 <li>Database backups: kept for 30 days, then deleted; deleted data disappears from backups within that time.</li>
 <li>Technical logs of the hosting provider: a few days at most.</li>
